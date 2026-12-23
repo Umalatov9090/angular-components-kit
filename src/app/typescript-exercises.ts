@@ -40,3 +40,5 @@ export function formatText(
 export function removeSymbol(text: string, symbol: string): string {
   return text.replaceAll(symbol, '');
 }
+
+
